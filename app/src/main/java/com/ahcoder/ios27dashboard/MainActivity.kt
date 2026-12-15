@@ -151,7 +151,7 @@ class MainActivity : Activity() {
         }
         scroll.addView(
             content,
-            ScrollView.LayoutParams(
+            FrameLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT,
                 ViewGroup.LayoutParams.WRAP_CONTENT
             )
@@ -587,7 +587,7 @@ class MainActivity : Activity() {
             setHintTextColor(0xFFB6C1E1.toInt())
             setTextColor(Color.WHITE)
             textSize = 15f
-            singleLine = true
+            isSingleLine = true
             setPadding(dp(14), dp(12), dp(14), dp(12))
             background = roundBackground(16, 0x27FFFFFF, 0x44FFFFFF)
         }
@@ -608,7 +608,7 @@ class MainActivity : Activity() {
         }
         listScroll.addView(
             list,
-            ScrollView.LayoutParams(
+            FrameLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT,
                 ViewGroup.LayoutParams.WRAP_CONTENT
             )
